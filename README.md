@@ -1,11 +1,11 @@
 <h1 align="center">Terd Imogen Inocentes</h1>
 
-<p align="center"><strong>Lead Software Engineer · AI Engineer · Full-Stack Developer</strong></p>
+<p align="center"><strong>Senior Full-Stack and AI Engineer · Taguig, Metro Manila, Philippines</strong></p>
 
 <p align="center">
-  <a href="https://terd.dev/">Portfolio</a> ·
-  <a href="https://ph.linkedin.com/in/terd/tl">LinkedIn</a> ·
-  <a href="mailto:terd@zentariph.com">Professional email</a>
+  <a href="https://www.imogen.dev">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/terd/">LinkedIn</a> ·
+  <a href="mailto:terddy03@gmail.com">Email</a>
 </p>
 
 <p align="center">
@@ -16,14 +16,16 @@ I lead the design and delivery of intelligent digital products, from software ar
 
 ## Selected Impact
 
-- **3M in client revenue in the first 6 months** using our gym enterprise SaaS platform
+- **₱3M+ in revenue** at Zentari Software, where I led engineering
+- **500 active members and ₱10M+ in member billing** on the Kaizen gym SaaS platform
 
-## Leadership & Ventures
+## Experience & Leadership
 
+- **Senior Full-Stack and AI Engineer** at Pro Solutions Technology Inc. (current)
 - **Lead Software Engineer** at [Nexvision Innovations](https://nexvision.info/)
-- **Founder** of [Zentari Software Solutions](https://www.facebook.com/zentarisoftwaresolution)
-- **Lead AI Engineer** at [Optrizo Digital Solutions](https://www.optrizo.com/)
-- **Club Captain** at [AWS Learning Club - Bughaw](https://www.facebook.com/profile.php?id=61585249732750)
+- **Lead Software Engineer** at [Zentari Software](https://www.facebook.com/zentarisoftwaresolution)
+- **AI Director** at [Optrizo Digital Solutions](https://www.optrizo.com/)
+- **President** of [AWS Learning Club - Bughaw](https://www.facebook.com/profile.php?id=61585249732750)
 
 ## Credentials
 
@@ -44,7 +46,7 @@ I lead the design and delivery of intelligent digital products, from software ar
     <td align="center" width="120">
       <img src="https://brandguide.asu.edu/profiles/contrib/webspark/modules/asu_brand/node_modules/@asu/component-header-footer/dist/assets/img/arizona-state-university-logo-vertical.png" alt="Arizona State University logo" width="90">
     </td>
-    <td><strong>Arizona State University Industry Track Scholar</strong></td>
+    <td><strong>Arizona State University Industry Professional Credentials Track</strong></td>
   </tr>
 </table>
 
@@ -60,7 +62,7 @@ I lead the design and delivery of intelligent digital products, from software ar
 ## Community Leadership
 
 - **Cloud Engineering Lead** at [WorkflowPH](https://www.facebook.com/WorkFlowPH)
-- **Club Captain**, AWS Learning Club - Bughaw
+- **President**, AWS Learning Club - Bughaw
 
 ## Beyond Engineering
 
@@ -68,4 +70,4 @@ Outside software development, I enjoy playing guitar, sports, online games, and 
 
 ## Contact
 
-**Professional email:** [terd@zentariph.com](mailto:terd@zentariph.com) · **LinkedIn:** [terd](https://ph.linkedin.com/in/terd/tl) · **Portfolio:** [terd.dev](https://terd.dev/)
+**Email:** [terddy03@gmail.com](mailto:terddy03@gmail.com) · **LinkedIn:** [terd](https://www.linkedin.com/in/terd/) · **Portfolio:** [imogen.dev](https://www.imogen.dev)
